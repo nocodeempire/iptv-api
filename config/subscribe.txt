@@ -1,12 +1,20 @@
-# 这是订阅源列表，每行一个订阅地址
-# 支持设置UA：https://xxx.com/subscribe.m3u UA="xxx"
-# This is a list of subscription sources, with one subscription address per line
-# Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
+# ============================================================
+# iptv-api 订阅源列表  (config/subscribe.txt)
+# 每行一个订阅地址，必须以 http:// 或 https:// 开头
+# 地址统一走 jsDelivr CDN，国内访问稳定；不要用 raw.githubusercontent.com
+# ============================================================
 
+# ① Guovin/iptv-api 官方公共结果（8 月快照，558 个精选频道，每频道多线路）
+https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u
 
+# ② dsj 电视家重生版（每日更新，855 个频道，覆盖地方台/港台/海外更广）
+https://cdn.jsdelivr.net/gh/bang359/dsj@main/dsjcs1.txt
 
+# ③ dsj 备用列表
+https://cdn.jsdelivr.net/gh/bang359/dsj@main/dsjcs.txt
 
 
 [WHITELIST]
-# 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
-# This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
+# 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
+# 仅当你确认某个源的线路稳定、不想被测速淘汰时才放进来。
+# 默认留空即可。
