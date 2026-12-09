@@ -13,6 +13,16 @@ https://cdn.jsdelivr.net/gh/bang359/dsj@main/dsjcs1.txt
 # ③ dsj 备用列表
 https://cdn.jsdelivr.net/gh/bang359/dsj@main/dsjcs.txt
 
+# ④ vbskycn/iptv（每日更新，央视/卫视/数字/地方/纪录分类齐全，同一频道多线路，2026-12-09 实测 433 条链接、104 个域名，无已知失效 IP）
+#    主要覆盖：央视频道、卫视频道、电影频道、数字频道、儿童频道、地方频道、纪录频道
+https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt
+
+# ⑤ zhi35/iptv（每日自动更新，含央卫/地方/港澳台，2026-12-09 实测 601 条链接、100 个域名，无已知失效 IP）
+https://cdn.jsdelivr.net/gh/zhi35/iptv@master/iptv.m3u
+
+# ⑥ hujingguang/ChinaIPTV（港澳台为主，61 个频道中港澳台 39 个，可补港澳台命中缺口）
+https://cdn.jsdelivr.net/gh/hujingguang/ChinaIPTV@main/cnTV_AutoUpdate.m3u8
+
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
