@@ -46,8 +46,20 @@ chmod 600 ~/.iptv_token
 ```bash
 mkdir -p ~/Documents/AI临时文件/dsj/github
 cd ~/Documents/AI临时文件/dsj/github
-curl -O https://raw.githubusercontent.com/nocodeempire/iptv-api/master/scripts/refresh.py
+curl -o refresh.py https://cdn.jsdelivr.net/gh/nocodeempire/iptv-api@master/scripts/refresh.py
 chmod +x refresh.py
+```
+
+国内 raw 域名经常超时，上面用的是 jsDelivr 镜像。如果 jsDelivr 也不通，换这个原始地址：
+
+```bash
+curl -o refresh.py https://raw.githubusercontent.com/nocodeempire/iptv-api/master/scripts/refresh.py
+```
+
+下载后确认文件完整（应该约 6800 字节）：
+
+```bash
+wc -c refresh.py
 ```
 
 先手动跑一次确认能通：
