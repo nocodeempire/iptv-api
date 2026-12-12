@@ -43,11 +43,35 @@ https://cdn.jsdelivr.net/gh/andywe0921-ops/iptv-live@main/live.txt
 # ⑪ bang359/dsj 央卫专列 yc.txt（516 个频道 / 640 条，新增兵团/农林/厦门/康巴/藏语等 34 个卫视，抽样 16/20 可播）
 https://cdn.jsdelivr.net/gh/bang359/dsj@main/yc.txt
 
+# ------------------------------------------------------------
+# 以下为 2026-12-12 第二轮从 GitHub「卫视」最新更新前 10 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率（UA okhttp/3.12.0，6 秒超时）；已排除重复源与低质源
+# ------------------------------------------------------------
+
+# ⑫ a1461750564/chaoshan-tv-sources 潮汕源（54 个频道 / 239 条，卫视 33 个，抽样 18/20 可播=90%；
+#    补大湾区卫视、汕头新闻综合/经济生活、东莞新闻综合，央卫线路数量充足，67 个域名）
+https://cdn.jsdelivr.net/gh/a1461750564/chaoshan-tv-sources@master/builtin_iptv.txt
+
+# ⑬ twh808/iptv-live 自动构建直播源（161 个频道 / 618 条，卫视 45 个，抽样 16/20 可播=80%；
+#    补康巴卫视、安多卫视（藏语）、农林卫视、厦门卫视、凤凰卫视、福建卫视、大湾区卫视）
+https://cdn.jsdelivr.net/gh/twh808/iptv-live@main/output/live.txt
+
+# ⑭ Dudu-Max93/pandatv-live 熊猫直播源 m3u（57 个频道 / 104 条，卫视 26 个，两轮抽样合计 20/40 可播=50%；
+#    补凤凰中文/资讯/香港、翡翠台、明珠台（港澳台缺口）、厦门卫视、大湾区卫视、广东系列）
+https://cdn.jsdelivr.net/gh/Dudu-Max93/pandatv-live@main/live.m3u
+
 # 已评估但未采用：
 #   dsj ku9.txt（抽样 0/20 可播）
 #   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
 #   jamsluuuuu/iptv 港澳台（抽样 8/20，港澳台已由 ⑥ 覆盖）
 #   realzza/aptv（境外线路为主，国内直连不佳）
+#   q58582322/tvbox-live tvbox.txt（抽样 0/20 可播，23 个频道与现有源完全重复）
+#   feynmanzhu/TVIP channels.m3u（抽样 9/20，URL 与现有源重复 92%，属衍生聚合；CGTN/台标噪音多）
+#   futrzl/iptv-clear live_cctv_ws.m3u（为已采用 ⑦ 的 m3u 同源变体，重复度高，跳过）
+#   LEEQQFF/TV（仓库 30MB 超大聚合，且已于上一轮评估过，故不再重复评估）
+#   jamsluuuuu/iptv（仓库 24MB 聚合，已于上一轮评估 8/20 可播，港澳台已由 ⑥ 覆盖）
+#   ShanguiL/tvbox-multi（多仓订阅，树内无 .m3u/.txt 直播源文件，仅有 JSON，按规则跳过）
+#   166864c-creator/tv-traffic-guard（安卓电视上行流量监控工具，与 IPTV 直播源无关）
 
 
 [WHITELIST]
