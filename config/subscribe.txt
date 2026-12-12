@@ -23,6 +23,32 @@ https://cdn.jsdelivr.net/gh/zhi35/iptv@master/iptv.m3u
 # ⑥ hujingguang/ChinaIPTV（港澳台为主，61 个频道中港澳台 39 个，可补港澳台命中缺口）
 https://cdn.jsdelivr.net/gh/hujingguang/ChinaIPTV@main/cnTV_AutoUpdate.m3u8
 
+# ------------------------------------------------------------
+# 以下为 2026-12-12 从 GitHub「卫视」最新更新前 10 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率；已排除重复源与 0%/低质源
+# ------------------------------------------------------------
+
+# ⑦ futrzhu/iptv-clear 央视卫视净化版（上游源清洗后只留央视+卫视，50 个频道 / 182 条，抽样 20/20 可播，全部 http 直连）
+https://cdn.jsdelivr.net/gh/futrzhu/iptv-clear@main/live_cctv_ws.txt
+
+# ⑧ futrzhu/iptv-clear 组播转单播版（50 个频道 / 849 条，抽样 20/20 可播，补央视卫视线路数量）
+https://cdn.jsdelivr.net/gh/futrzhu/iptv-clear@main/live_ipv4_multicast.txt
+
+# ⑨ wlongdan/tvbox 精筛直播源（51 个频道 / 142 条央视卫视线路，抽样 18/20 可播）
+https://cdn.jsdelivr.net/gh/wlongdan/tvbox@main/live.m3u
+
+# ⑩ andywe0921-ops/iptv-live（央视/卫视/河南/上海/凤凰/港澳台，61 个频道 / 101 条，抽样 13/20 可播；补上海与凤凰）
+https://cdn.jsdelivr.net/gh/andywe0921-ops/iptv-live@main/live.txt
+
+# ⑪ bang359/dsj 央卫专列 yc.txt（516 个频道 / 640 条，新增兵团/农林/厦门/康巴/藏语等 34 个卫视，抽样 16/20 可播）
+https://cdn.jsdelivr.net/gh/bang359/dsj@main/yc.txt
+
+# 已评估但未采用：
+#   dsj ku9.txt（抽样 0/20 可播）
+#   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
+#   jamsluuuuu/iptv 港澳台（抽样 8/20，港澳台已由 ⑥ 覆盖）
+#   realzza/aptv（境外线路为主，国内直连不佳）
+
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
