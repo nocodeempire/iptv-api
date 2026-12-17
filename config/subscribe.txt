@@ -60,6 +60,19 @@ https://cdn.jsdelivr.net/gh/twh808/iptv-live@main/output/live.txt
 #    补凤凰中文/资讯/香港、翡翠台、明珠台（港澳台缺口）、厦门卫视、大湾区卫视、广东系列）
 https://cdn.jsdelivr.net/gh/Dudu-Max93/pandatv-live@main/live.m3u
 
+# ------------------------------------------------------------
+# 以下为 2026-12-17 从 GitHub「卫视」最新更新前 10 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率（UA okhttp/3.12.0，6 秒超时）；已排除重复源与低质源
+# ------------------------------------------------------------
+
+# ⑮ ddon900/iptv-zby 每日自动更新央卫源 m3u（47 个频道 / 47 条，卫视 27 个，抽样 20/20 可播=100%；
+#    补东方卫视 4K、湖南卫视 4K、兵团卫视、厦门卫视、延边卫视、三沙卫视、人间卫视；同仓 zb.txt 为同内容变体不重复采用）
+https://cdn.jsdelivr.net/gh/ddon900/iptv-zby@main/zb.m3u
+
+# ⑯ TAO-2026-beep/iptv-hub 精选直播源 m3u（62 个频道 / 84 条，卫视 25 个，抽样 20/20 可播=100%；
+#    补凤凰中文/资讯双线路、无线新闻台、河北少儿、辽宁青少、龙华卡通、新动漫及多省卫视双线路）
+https://cdn.jsdelivr.net/gh/TAO-2026-beep/iptv-hub@main/live.m3u
+
 # 已评估但未采用：
 #   dsj ku9.txt（抽样 0/20 可播）
 #   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
@@ -72,6 +85,15 @@ https://cdn.jsdelivr.net/gh/Dudu-Max93/pandatv-live@main/live.m3u
 #   jamsluuuuu/iptv（仓库 24MB 聚合，已于上一轮评估 8/20 可播，港澳台已由 ⑥ 覆盖）
 #   ShanguiL/tvbox-multi（多仓订阅，树内无 .m3u/.txt 直播源文件，仅有 JSON，按规则跳过）
 #   166864c-creator/tv-traffic-guard（安卓电视上行流量监控工具，与 IPTV 直播源无关）
+#   stgacyg/cygiptv IPTV.m3u/STV.m3u/CCTV.m3u（全为 IPv6 线路且 URL 与现有源 100% 重复，跳过）
+#   cicivi/jsyd-iptv m3u/iptv.m3u8（206 频道 / 210 条，205 条集中于 ott.mobaibox.com，直连抽样 0/20 可播，跳过）
+#   zhao-zg/zhibo（树内仅有 channels.json/epg.json/png，无 .m3u/.txt 直播源文件，按规则跳过）
+#   lalalasihao/fuyang-normal-university-west-lake-3d-assets（阜阳师大 3D 建模素材，与 IPTV 无关）
+#   LEEQQFF/TV（118MB 超大聚合，前两轮已评估，不再重复评估）
+#   jamsluuuuu/iptv（29MB 聚合，上轮已评估 8/20 可播，港澳台已由 ⑥ 覆盖）
+#   realzza/aptv（上轮已评估，境外线路为主，国内直连不佳）
+#   andywe0921-ops/iptv-live（已采用为 ⑩，本轮无新增变化，跳过）
+#   ddon900/iptv-zby zb.txt（与同仓 zb.m3u 同源同内容，不重复采用）
 
 
 [WHITELIST]
