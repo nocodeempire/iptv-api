@@ -73,6 +73,19 @@ https://cdn.jsdelivr.net/gh/ddon900/iptv-zby@main/zb.m3u
 #    补凤凰中文/资讯双线路、无线新闻台、河北少儿、辽宁青少、龙华卡通、新动漫及多省卫视双线路）
 https://cdn.jsdelivr.net/gh/TAO-2026-beep/iptv-hub@main/live.m3u
 
+# ------------------------------------------------------------
+# 以下为 2026-12-18 从 GitHub「卫视」最新更新前 20 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率（UA okhttp/3.12.0，6 秒超时）；已排除重复源与低质源
+# ------------------------------------------------------------
+
+# ⑰ luzheng153/mytv-sources 央视及省级卫视直播源 m3u（163 个频道 / 314 条，卫视 39 个，抽样 17/20 可播=85%；
+#    补凤凰中文/资讯/香港、翡翠台、明珠台、西藏/兵团/农林/厦门/三沙/香港卫视、CCTV-4K，另含影视轮播频道）
+https://cdn.jsdelivr.net/gh/luzheng153/mytv-sources@main/live.m3u
+
+# ⑱ yanghanhanyingshi/iptv 港台/卫视/央视自动采集 m3u（68 个频道 / 1706 条，卫视 29 个，抽样 13/20 可播=65%；
+#    补凤凰卫视、TVB Plus、TVB星河、无线新闻台、翡翠台、明珠台及多省少儿频道；两份同源 live.txt 不重复采用）
+https://cdn.jsdelivr.net/gh/yanghanhanyingshi/iptv@main/live.m3u
+
 # 已评估但未采用：
 #   dsj ku9.txt（抽样 0/20 可播）
 #   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
@@ -94,7 +107,14 @@ https://cdn.jsdelivr.net/gh/TAO-2026-beep/iptv-hub@main/live.m3u
 #   realzza/aptv（上轮已评估，境外线路为主，国内直连不佳）
 #   andywe0921-ops/iptv-live（已采用为 ⑩，本轮无新增变化，跳过）
 #   ddon900/iptv-zby zb.txt（与同仓 zb.m3u 同源同内容，不重复采用）
-
+#   lzp1314/hd-iptv iptvhd/defaults/hubei-mobile.m3u（52 频道 / 52 条，源为 ztecdn.hb.chinamobile.com 湖北移动内网 CDN，直连抽样 0/20 可播，跳过）
+#   JIDAIN/sichuan-iptv output/parents-test.m3u（20 频道 / 20 条，70% URL 与现有源重复，直连抽样 8/20=40%，信息增量过低，跳过）
+#   junchao321/JunTV output/result.m3u（271 频道 / 2457 条，9% 重复，直连抽样 0/20 可播，跳过）
+#   victoriajrorie/iptv-api output/result.m3u（693 频道 / 2420 条，34% 重复，直连抽样 6/20=30%，跳过）
+#   chendi0207/IPTV output/result.m3u（717 频道 / 3255 条，40% 重复，直连抽样 6/20=30%，跳过）
+#   alexyanghx/TV output/result.m3u（715 频道 / 3249 条，39% 重复，直连抽样 5/20=25%，跳过）
+#   fgwxh/iptv-api output/result.m3u（jsDelivr 抓取返回 403，且与上述 iptv-api 系模板 fork 同质，跳过）
+#   yanghanhanyingshi/iptv live.txt / result.txt（与已采用 ⑱ live.m3u 同内容变体，不重复采用）
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
