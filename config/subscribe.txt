@@ -133,6 +133,9 @@ https://cdn.jsdelivr.net/gh/akiralereal/iptv@main/IPTV.m3u
 #   Mknecar/codex-dreamskin（Codex 桌面端自定义背景引擎，与 IPTV 无关）
 #   ZXT-5201314/Blender_Solar_Minuet（Blender 太阳系轨道渲染工程，与 IPTV 无关）
 
+#   duan1998/YingYing-TV（Android TV 家庭影音/自动追剧应用源码，树内无 .m3u/.m3u8 直播源文件，与 IPTV 源无关，跳过）
+#   monkey-wenjun/tv_boot_guard（Android TV 家长门卫应用源码，树内仅 holidays.txt 与构建产物，无直播源文件，与 IPTV 无关，跳过）
+
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
 # 仅当你确认某个源的线路稳定、不想被测速淘汰时才放进来。
