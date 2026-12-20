@@ -86,6 +86,15 @@ https://cdn.jsdelivr.net/gh/luzheng153/mytv-sources@main/live.m3u
 #    补凤凰卫视、TVB Plus、TVB星河、无线新闻台、翡翠台、明珠台及多省少儿频道；两份同源 live.txt 不重复采用）
 https://cdn.jsdelivr.net/gh/yanghanhanyingshi/iptv@main/live.m3u
 
+# 2026-12-20 从 GitHub「卫视」最新更新前 20 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率（UA okhttp/3.12.0，6 秒超时）；已排除重复源与低质源
+# ------------------------------------------------------------
+
+# ⑲ akiralereal/iptv 自托管 IPTV 项目默认源 m3u（23 个频道 / 23 条，卫视 2 个，抽样 15/20 可播=75%；
+#    补湖南卫视 4K、浙江卫视 4K、苏州 4K 及苏州/洛阳/青海地方台；同仓 from-the-web.m3u 抽样 40% 且重复度高不采用，
+#    IPTV-overseas.m3u 为纯海外频道无卫视/港澳台增量不采用）
+https://cdn.jsdelivr.net/gh/akiralereal/iptv@main/IPTV.m3u
+
 # 已评估但未采用：
 #   dsj ku9.txt（抽样 0/20 可播）
 #   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
@@ -115,6 +124,14 @@ https://cdn.jsdelivr.net/gh/yanghanhanyingshi/iptv@main/live.m3u
 #   alexyanghx/TV output/result.m3u（715 频道 / 3249 条，39% 重复，直连抽样 5/20=25%，跳过）
 #   fgwxh/iptv-api output/result.m3u（jsDelivr 抓取返回 403，且与上述 iptv-api 系模板 fork 同质，跳过）
 #   yanghanhanyingshi/iptv live.txt / result.txt（与已采用 ⑱ live.m3u 同内容变体，不重复采用）
+#   akiralereal/iptv from-the-web/from-the-web.m3u（76 频道 / 76 条，港澳台/海外频道为主，直连抽样 8/20=40%，跳过）
+#   akiralereal/iptv IPTV-overseas.m3u（41 频道 / 41 条，纯海外新闻/体育/娱乐频道，抽样 18/20 可播，但无卫视/上海/凤凰/港澳台缺口增量，跳过）
+#   houzhiwei071-png/live-sources output/cn.m3u（1093 频道 / 2071 条，多国聚合大文件，51% URL 重复，直连抽样 9/20=45%；同仓 cn.txt 同内容，跳过）
+#   coollightxp/omi-av assets/cctv/cctv_live.m3u（83 频道 / 83 条，全部为 webview:// 应用内嵌页地址，非直播流，播放器项目资源，跳过）
+#   scp096felix-cmyk/zombie-country-cim（县城僵尸模拟器网页游戏，与 IPTV 无关）
+#   uncat2310/aliyun-cdt-traffic-guard（阿里云 CDT 流量守卫监控面板，与 IPTV 无关）
+#   Mknecar/codex-dreamskin（Codex 桌面端自定义背景引擎，与 IPTV 无关）
+#   ZXT-5201314/Blender_Solar_Minuet（Blender 太阳系轨道渲染工程，与 IPTV 无关）
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
