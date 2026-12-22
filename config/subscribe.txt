@@ -95,6 +95,19 @@ https://cdn.jsdelivr.net/gh/yanghanhanyingshi/iptv@main/live.m3u
 #    IPTV-overseas.m3u 为纯海外频道无卫视/港澳台增量不采用）
 https://cdn.jsdelivr.net/gh/akiralereal/iptv@main/IPTV.m3u
 
+# ------------------------------------------------------------
+# 以下为 2026-12-22 从 GitHub「卫视」最新更新前 20 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率（UA okhttp/3.12.0，6 秒超时）；已排除重复源与低质源
+# ------------------------------------------------------------
+
+# ⑳ wpc6666/tvbox-live TVBox 精选直播源（57 个频道 / 231 条，卫视 35 个，抽样 19/20 可播=95%；
+#    补兵团卫视、三沙卫视、延边卫视、凤凰中文/资讯、CCTV-4K 及全国卫视多线路）
+https://cdn.jsdelivr.net/gh/wpc6666/tvbox-live@main/live.m3u
+
+# ㉑ Kevin2025-sys/IPTV-Free-24H 每 6 小时自动检测直播源（490 个频道 / 490 条，卫视 39 个，抽样 17/20 可播=85%；
+#    补凤凰卫视中文/资讯、翡翠台/明珠台/TVB Plus/TVB星河、东方卫视 4K、西藏卫视（中文/藏语）、人间卫视、三沙/延边卫视及大批地方台）
+https://cdn.jsdelivr.net/gh/Kevin2025-sys/IPTV-Free-24H@main/playlist.m3u
+
 # 已评估但未采用：
 #   dsj ku9.txt（抽样 0/20 可播）
 #   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
@@ -135,6 +148,9 @@ https://cdn.jsdelivr.net/gh/akiralereal/iptv@main/IPTV.m3u
 
 #   duan1998/YingYing-TV（Android TV 家庭影音/自动追剧应用源码，树内无 .m3u/.m3u8 直播源文件，与 IPTV 源无关，跳过）
 #   monkey-wenjun/tv_boot_guard（Android TV 家长门卫应用源码，树内仅 holidays.txt 与构建产物，无直播源文件，与 IPTV 无关，跳过）
+#   ggg1222/iptv-live（仓库内仅有 README.md，无 .m3u/.m3u8/.txt 直播源文件，跳过）
+#   Kevin2025-sys/IPTV-Free-24H playlist_all.m3u（与已采用 ㉑ playlist.m3u 同源含备用线路变体，不重复采用）
+#   GBDJXB/Stronghold-Protocol-Next（明日方舟「卫戍协议-规程」策略研究工具，与 IPTV 无关）
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
