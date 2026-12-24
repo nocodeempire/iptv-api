@@ -108,6 +108,16 @@ https://cdn.jsdelivr.net/gh/wpc6666/tvbox-live@main/live.m3u
 #    补凤凰卫视中文/资讯、翡翠台/明珠台/TVB Plus/TVB星河、东方卫视 4K、西藏卫视（中文/藏语）、人间卫视、三沙/延边卫视及大批地方台）
 https://cdn.jsdelivr.net/gh/Kevin2025-sys/IPTV-Free-24H@main/playlist.m3u
 
+# ------------------------------------------------------------
+# 以下为 2026-12-25 从 GitHub「卫视」最新更新前 20 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率（UA okhttp/3.12.0，6 秒超时）；已排除重复源与低质源
+# ------------------------------------------------------------
+
+# ㉒ adminouyang/TV 自动更新直播源聚合（537 个频道 / 2401 条，卫视 43 个，抽样 12/20 可播=60%，URL 重复度约 9%；
+#    补凤凰中文/资讯/电影/香港、翡翠台/翡翠台 4K/明珠台、TVB Plus/J1/J2、香港/澳门/台湾频道、北京卫视 4K 超高清、
+#    兵团五师、三沙/延边/厦门/康巴/安多/农林卫视及上海与大批地方台）
+https://cdn.jsdelivr.net/gh/adminouyang/TV@master/output/result.m3u
+
 # 已评估但未采用：
 #   dsj ku9.txt（抽样 0/20 可播）
 #   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
@@ -151,6 +161,13 @@ https://cdn.jsdelivr.net/gh/Kevin2025-sys/IPTV-Free-24H@main/playlist.m3u
 #   ggg1222/iptv-live（仓库内仅有 README.md，无 .m3u/.m3u8/.txt 直播源文件，跳过）
 #   Kevin2025-sys/IPTV-Free-24H playlist_all.m3u（与已采用 ㉑ playlist.m3u 同源含备用线路变体，不重复采用）
 #   GBDJXB/Stronghold-Protocol-Next（明日方舟「卫戍协议-规程」策略研究工具，与 IPTV 无关）
+#   zhanlala/bj-telecom-iptv live.m3u（160 频道 / 371 条，直连抽样 17/20=85%，但 326/371 为 /rtp/ /udp/ 组播转单播地址，按「纯组播不用」规则跳过）
+#   funwukong/tv-search tv.m3u（1226 频道 / 1235 条，卫视 87 个，URL 与现有源重复约 12%，海外/港澳台聚合为主，直连抽样 8/20=40%，跳过）
+#   271611347/iptv-merged merged.m3u（804 频道 / 826 条，668/826=80% URL 与现有源重复，属衍生聚合，跳过）
+#   xiaoguangliu049/TV output/result.m3u（727 频道 / 2526 条，29% 重复，直连抽样 7/20=35%，跳过）
+#   naslovedna/iptv-api output/result.m3u（772 频道 / 2748 条，28% 重复，直连抽样 1/20=5%，跳过）
+#   hhyy888/TV output/result.m3u（735 频道 / 2564 条，30% 重复，直连抽样 5/20=25%，跳过）
+#   xiongjian83/TV1 output/result.m3u（733 频道 / 3325 条，35% 重复，直连抽样 4/20=20%，跳过）
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
