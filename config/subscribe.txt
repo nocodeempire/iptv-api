@@ -168,6 +168,8 @@ https://cdn.jsdelivr.net/gh/adminouyang/TV@master/output/result.m3u
 #   naslovedna/iptv-api output/result.m3u（772 频道 / 2748 条，28% 重复，直连抽样 1/20=5%，跳过）
 #   hhyy888/TV output/result.m3u（735 频道 / 2564 条，30% 重复，直连抽样 5/20=25%，跳过）
 #   xiongjian83/TV1 output/result.m3u（733 频道 / 3325 条，35% 重复，直连抽样 4/20=20%，跳过）
+#   chshch1/Csc-ysp（Android 电视直播 App 源码，树内仅 README/Kotlin/js/图标，无 .m3u/.m3u8/.txt 直播源文件，跳过）
+#   selui-16/selui-16 docs/cn.m3u（194 频道 / 194 条，卫视 45 个，26.8% URL 与现有源重复，直连抽样 6/20=30%，跳过；同仓 docs/kb-live.txt 为 1764 频道 / 2129 条，虽抽样 20/20 可播，但 1300+ 频道为斗鱼主播/歌曲/女团/舞曲/电台/慢直播等非电视噪音、全部线路集中于单一第三方代理 45.192.97.170:8880 且复测出现超时，增量又已被 ㉑㉒ 覆盖，不采用）
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
