@@ -118,6 +118,16 @@ https://cdn.jsdelivr.net/gh/Kevin2025-sys/IPTV-Free-24H@main/playlist.m3u
 #    兵团五师、三沙/延边/厦门/康巴/安多/农林卫视及上海与大批地方台）
 https://cdn.jsdelivr.net/gh/adminouyang/TV@master/output/result.m3u
 
+# ------------------------------------------------------------
+# 以下为 2026-12-27 从 GitHub「卫视」最新更新前 20 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率（UA okhttp/3.12.0，6 秒超时）；已排除重复源与低质源
+# ------------------------------------------------------------
+
+# ㉓ Viciy2023/oneiptv-sources 自动优选直播源 m3u8（83 个频道 / 102 条，卫视 51 个，抽样 20/20 可播=100%，URL 重复度约 10%；
+#    补江苏卫视 4K、浙江卫视 4K、东方卫视 4K、内蒙古蒙古语卫视、西藏藏语卫视、农林卫视、兵团卫视、延边卫视、康巴卫视、三沙卫视、
+#    齐鲁卫视、东南卫视、海峡卫视、星空卫视、香港卫视、东森美洲卫视、澳亚卫视、大湾区卫视（海外版）、凤凰中文等卫视缺口）
+https://cdn.jsdelivr.net/gh/Viciy2023/oneiptv-sources@main/channels.m3u8
+
 # 已评估但未采用：
 #   dsj ku9.txt（抽样 0/20 可播）
 #   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
@@ -170,6 +180,10 @@ https://cdn.jsdelivr.net/gh/adminouyang/TV@master/output/result.m3u
 #   xiongjian83/TV1 output/result.m3u（733 频道 / 3325 条，35% 重复，直连抽样 4/20=20%，跳过）
 #   chshch1/Csc-ysp（Android 电视直播 App 源码，树内仅 README/Kotlin/js/图标，无 .m3u/.m3u8/.txt 直播源文件，跳过）
 #   selui-16/selui-16 docs/cn.m3u（194 频道 / 194 条，卫视 45 个，26.8% URL 与现有源重复，直连抽样 6/20=30%，跳过；同仓 docs/kb-live.txt 为 1764 频道 / 2129 条，虽抽样 20/20 可播，但 1300+ 频道为斗鱼主播/歌曲/女团/舞曲/电台/慢直播等非电视噪音、全部线路集中于单一第三方代理 45.192.97.170:8880 且复测出现超时，增量又已被 ㉑㉒ 覆盖，不采用）
+#   Eric-hyc/easywatch（Android 视频监控/直播应用源码，树内仅 channels.json 无 .m3u/.m3u8 直播源文件，与 IPTV 源无关，跳过）
+#   star-perx/Skyler_Satellite_Orbit（卫星轨道可视化网页工程，.txt 均为 TLE 轨道根数数据而非直播源，与 IPTV 无关，跳过）
+#   Useradmin236/yaoguang-galaxy（银河可视化网页项目，.txt 均为字体/三方许可证文本，无直播源文件，与 IPTV 无关，跳过）
+#   presscat-oss/iptv-epg（仅 epg.xml / epg.xml.gz 节目单文件，无 .m3u/.txt 直播源文件，跳过）
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
