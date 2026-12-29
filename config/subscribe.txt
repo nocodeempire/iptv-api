@@ -128,6 +128,17 @@ https://cdn.jsdelivr.net/gh/adminouyang/TV@master/output/result.m3u
 #    齐鲁卫视、东南卫视、海峡卫视、星空卫视、香港卫视、东森美洲卫视、澳亚卫视、大湾区卫视（海外版）、凤凰中文等卫视缺口）
 https://cdn.jsdelivr.net/gh/Viciy2023/oneiptv-sources@main/channels.m3u8
 
+# ------------------------------------------------------------
+# 以下为 2026-12-29 从 GitHub「卫视」最新更新前 20 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率（UA okhttp/3.12.0，6 秒超时）；已排除重复源与低质源
+# ------------------------------------------------------------
+
+# ㉔ fang-muse/fang-tv 个人电视直播订阅源（147 个频道 / 283 条，卫视 42 个，两轮抽样 26/40 可播=65%，URL 重复度约 33%；
+#    补凤凰中文/资讯/香港、TVB 翡翠台/翡翠台 4K/明珠台/TVB Plus/TVB 星河/无线新闻/娱乐新闻台、港台电视 31/32、有线新闻台、澳门莲花卫视、
+#    星空卫视、人间卫视、VIUTV/HOY TV、东森超视/TVBS 亚洲、东方卫视 4K、大湾区卫视（海外版）、西藏卫视（中文/藏语）、三沙/延边卫视及广东多套地方台；
+#    同仓 fang-tv.txt 与 fang-tv.m3u 内容完全一致，仅采用一份）
+https://cdn.jsdelivr.net/gh/fang-muse/fang-tv@main/fang-tv.m3u
+
 # 已评估但未采用：
 #   dsj ku9.txt（抽样 0/20 可播）
 #   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
@@ -184,6 +195,10 @@ https://cdn.jsdelivr.net/gh/Viciy2023/oneiptv-sources@main/channels.m3u8
 #   star-perx/Skyler_Satellite_Orbit（卫星轨道可视化网页工程，.txt 均为 TLE 轨道根数数据而非直播源，与 IPTV 无关，跳过）
 #   Useradmin236/yaoguang-galaxy（银河可视化网页项目，.txt 均为字体/三方许可证文本，无直播源文件，与 IPTV 无关，跳过）
 #   presscat-oss/iptv-epg（仅 epg.xml / epg.xml.gz 节目单文件，无 .m3u/.txt 直播源文件，跳过）
+#   ChunShingLee/opsdeck-lingke（拼多多多店智能客服与店铺运营系统，与 IPTV 无关）
+#   RosenFFF/awesome-prediction-markets-osint（预测市场/开源情报套利资料库，与 IPTV 无关）
+#   combodevy/CCTVfreeBox（Android TV 直播盒子源码，ChannelCatalog.java 仅内置央视频/央视网官方网页地址，树内无 .m3u/.m3u8/.txt 直播流文件，跳过）
+#   along1231/iptv-api output/result.m3u（715 频道 / 3274 条，卫视 42 个，4% 重复，103 条为组播/内网地址，iptv-api 模板衍生聚合，直连抽样 5/20=25%，跳过）
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
