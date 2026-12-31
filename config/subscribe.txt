@@ -139,6 +139,17 @@ https://cdn.jsdelivr.net/gh/Viciy2023/oneiptv-sources@main/channels.m3u8
 #    同仓 fang-tv.txt 与 fang-tv.m3u 内容完全一致，仅采用一份）
 https://cdn.jsdelivr.net/gh/fang-muse/fang-tv@main/fang-tv.m3u
 
+# ------------------------------------------------------------
+# 以下为 2026-12-31 从 GitHub「卫视」最新更新前 20 个仓库中筛选新增
+# 筛选方式：直连抽样 20 条测可播率（UA okhttp/3.12.0，6 秒超时）；已排除重复源与低质源
+# ------------------------------------------------------------
+
+# ㉕ zhang121zz/tv IPTV 直播源聚合清单（854 个频道 / 891 条，卫视 72 个，URL 重复度约 31.5%，两轮抽样 23/40 可播=58%；
+#    补兵团五师双河、安多卫视、康巴卫视、农林/中国农林卫视、厦门卫视、三沙卫视、延边卫视、凤凰中文/资讯/香港、
+#    明珠台/翡翠台/TVB Plus、港台电视31、无线新闻台/有线新闻、北京/山东/江苏/浙江/湖南/东方/深圳/广东/四川/天津/贵州/辽宁/重庆 4K 及地方台；
+#    同仓 tv.m3u 重复度 71.8% 不采用，live8~live15.m3u 为历史快照变体不重复采用）
+https://cdn.jsdelivr.net/gh/zhang121zz/tv@main/live.m3u
+
 # 已评估但未采用：
 #   dsj ku9.txt（抽样 0/20 可播）
 #   LEEQQFF/TV tv.m3u（抽样 8/20，含大量春晚/CGTN/地方县市台，噪音多）
@@ -199,6 +210,10 @@ https://cdn.jsdelivr.net/gh/fang-muse/fang-tv@main/fang-tv.m3u
 #   RosenFFF/awesome-prediction-markets-osint（预测市场/开源情报套利资料库，与 IPTV 无关）
 #   combodevy/CCTVfreeBox（Android TV 直播盒子源码，ChannelCatalog.java 仅内置央视频/央视网官方网页地址，树内无 .m3u/.m3u8/.txt 直播流文件，跳过）
 #   along1231/iptv-api output/result.m3u（715 频道 / 3274 条，卫视 42 个，4% 重复，103 条为组播/内网地址，iptv-api 模板衍生聚合，直连抽样 5/20=25%，跳过）
+#   paopao-sudo/aimSat（卫星通信工程师对星/链路预算/信噪比换算移动端计算手册，树内无 .m3u/.m3u8/.txt 直播源文件，与 IPTV 无关）
+#   zhang121zz/tv tv.m3u（723 频道 / 898 条，71.8% URL 与现有源重复，属衍生聚合，直连抽样未测即因重复跳过）
+#   tanbechumi-sketch/my-tv-iptv output/ipv4.m3u（53 频道 / 159 条，卫视 34 个，22.6% 重复，直连抽样 5/20=25%，跳过）
+#   tanbechumi-sketch/my-tv-iptv output/live.m3u（53 频道 / 405 条，223 条为 [2409:...] IPv6 线路，直连抽样 2/20=10%，跳过）
 
 [WHITELIST]
 # 白名单内的订阅源所获取的接口【不参与测速】，始终保留在结果最前面。
